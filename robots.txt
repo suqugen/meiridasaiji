@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://suqugen.github.io/meiridasaiji/sitemap.xml
